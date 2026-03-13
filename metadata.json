@@ -1,0 +1,7 @@
+{
+  "name": "TicketSwap Stories",
+  "description": "A mobile-first platform to share and claim movie tickets you can't attend. Features city-based feeds, Instagram-style stories, and real-time chat.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
